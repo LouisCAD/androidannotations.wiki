@@ -99,7 +99,7 @@ As you are using a snapshot version, you are probably building a debug apk, so y
 ```shell
 ./gradlew assembleDebug --refresh-dependencies
 ```
-to build your debug apk and update your project's main and debug dependencies, which should include AA's snapshot.
+to assemble your all your modules and update your project's main and debug dependencies, which should include AA's snapshot.
 
 If you aren't using Android Studio, don't have and don't want the gradle wrapper, remove the `w` after gradle.
 
